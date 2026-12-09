@@ -10,7 +10,7 @@ screen.bgcolor("#12001c")
 screen.title("LOVE YOU T")
 
 t= turtle.Turtle()
-t.speed(0)
+t.speed(0)#adjust to your liking
 
 def stars():
     t.penup()
