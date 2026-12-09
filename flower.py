@@ -7,7 +7,7 @@ random.seed(7)
 screen=turtle.Screen()
 screen.setup(800,480)
 screen.bgcolor("#12001c")
-screen.title("LOVE YOU")
+screen.title("LOVE YOU T")
 
 t= turtle.Turtle()
 t.speed(0)
